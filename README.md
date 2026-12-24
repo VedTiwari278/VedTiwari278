@@ -1,21 +1,23 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:020617,40:082F49,75:312E81,100:020617&text=VED%20PRAKASH%20TIWARI&fontColor=E0FBFF&fontSize=43&fontAlignY=43&desc=FULL%20STACK%20DEVELOPER%20%7C%20MERN%20STACK%20ENGINEER&descSize=14&descAlignY=62&stroke=22D3EE&strokeWidth=1" width="100%" />
+<img src="./assets/hero-banner.jpg" alt="Ved Prakash Tiwari - Full Stack Developer" width="100%" />
+
+<br/><br/>
 
 <a href="https://vedtiwari.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-00D9F5?style=for-the-badge&logo=vercel&logoColor=black"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://github.com/VedTiwari278">
 <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:vedtiwari278@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONTACT-A855F7?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=800&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Developing+Scalable+Backend+Systems;Creating+MERN+Stack+SaaS+Products;Code.+Build.+Innovate." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=800&color=C084FC&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Developing+Scalable+Backend+Systems;Creating+MERN+Stack+SaaS+Products;Code.+Build.+Innovate." />
 
 </div>
 
