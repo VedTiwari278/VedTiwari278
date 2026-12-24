@@ -1,0 +1,294 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="850" viewBox="0 0 1500 850" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1500" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020817"/>
+      <stop offset=".48" stop-color="#07152C"/>
+      <stop offset="1" stop-color="#09051D"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10243B" stop-opacity=".97"/>
+      <stop offset="1" stop-color="#080F22" stop-opacity=".98"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67F5FF"/>
+      <stop offset="1" stop-color="#00A6D6"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D99BFF"/>
+      <stop offset="1" stop-color="#753CFF"/>
+    </linearGradient>
+    <linearGradient id="cardCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#103C50"/>
+      <stop offset=".55" stop-color="#0B2035"/>
+      <stop offset="1" stop-color="#071324"/>
+    </linearGradient>
+    <linearGradient id="cardPurple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#34204F"/>
+      <stop offset=".55" stop-color="#171A38"/>
+      <stop offset="1" stop-color="#0B1328"/>
+    </linearGradient>
+    <linearGradient id="editor" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#15283C"/>
+      <stop offset="1" stop-color="#080F1D"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientTransform="translate(730 340) rotate(90) scale(470 760)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00DFFF" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#00DFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx="0" cy="0" r="1" gradientTransform="translate(1190 340) rotate(90) scale(350 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="smallGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse">
+      <path d="M55 0H0V55" stroke="#3B7890" stroke-opacity=".12" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#67F5FF" fill-opacity=".2"/>
+    </pattern>
+    <clipPath id="editorClip"><rect x="55" y="300" width="420" height="355" rx="17"/></clipPath>
+    <clipPath id="card1Clip"><rect x="520" y="290" width="270" height="350" rx="20"/></clipPath>
+    <clipPath id="card2Clip"><rect x="815" y="290" width="270" height="350" rx="20"/></clipPath>
+    <clipPath id="card3Clip"><rect x="1110" y="290" width="175" height="330" rx="20"/></clipPath>
+    <clipPath id="card4Clip"><rect x="1300" y="310" width="150" height="300" rx="20"/></clipPath>
+  </defs>
+
+  <!-- BACKGROUND -->
+  <rect width="1500" height="850" rx="22" fill="url(#bg)"/>
+  <rect width="1500" height="850" rx="22" fill="url(#grid)"/>
+  <rect width="1500" height="850" rx="22" fill="url(#glowC)"/>
+  <rect width="1500" height="850" rx="22" fill="url(#glowP)"/>
+
+  <!-- STARS -->
+  <g fill="#D8F7FF">
+    <circle cx="55" cy="70" r="1.5"/><circle cx="125" cy="155" r="1"/>
+    <circle cx="230" cy="65" r="1.4"/><circle cx="365" cy="45" r="1"/>
+    <circle cx="490" cy="105" r="1.3"/><circle cx="620" cy="55" r="1"/>
+    <circle cx="810" cy="65" r="1.8"/><circle cx="930" cy="115" r="1"/>
+    <circle cx="1070" cy="55" r="1.4"/><circle cx="1190" cy="95" r="1"/>
+    <circle cx="1360" cy="70" r="1.5"/><circle cx="1450" cy="155" r="1"/>
+    <circle cx="90" cy="250" r="1"/><circle cx="290" cy="245" r="1.3"/>
+    <circle cx="470" cy="200" r="1"/><circle cx="760" cy="215" r="1.3"/>
+    <circle cx="1010" cy="180" r="1"/><circle cx="1320" cy="220" r="1.5"/>
+    <circle cx="80" cy="730" r="1.2"/><circle cx="250" cy="790" r="1"/>
+    <circle cx="490" cy="750" r="1.5"/><circle cx="750" cy="790" r="1"/>
+    <circle cx="1010" cy="750" r="1.2"/><circle cx="1250" cy="790" r="1"/>
+    <circle cx="1430" cy="720" r="1.5"/>
+  </g>
+
+  <!-- NETWORK LINES -->
+  <g stroke="#00DFFF" stroke-opacity=".38" stroke-width="1.3">
+    <path d="M70 190L195 130L330 205L455 120L510 250L330 205L195 130L220 280L455 120"/>
+    <path d="M1000 120L1130 170L1260 120L1400 210L1320 300L1130 170L1190 350L1400 210"/>
+    <path d="M100 700L220 620L350 760L470 680L390 820L220 620"/>
+    <path d="M1080 710L1210 600L1360 680L1450 570L1210 600L1270 790L1360 680"/>
+  </g>
+  <g stroke="#B66BFF" stroke-opacity=".38" stroke-width="1.2">
+    <path d="M1120 170L1255 120L1380 230L1255 350L1120 170"/>
+    <path d="M960 650L1080 710L1200 600L1360 680L1450 570"/>
+    <path d="M250 150L330 205L420 330L350 450"/>
+  </g>
+  <g fill="#00E5FF" filter="url(#smallGlow)">
+    <circle cx="195" cy="130" r="5"/><circle cx="330" cy="205" r="4"/>
+    <circle cx="455" cy="120" r="4"/><circle cx="510" cy="250" r="3"/>
+    <circle cx="1000" cy="120" r="4"/><circle cx="1130" cy="170" r="5"/>
+    <circle cx="220" cy="620" r="4"/><circle cx="350" cy="760" r="4"/>
+    <circle cx="1210" cy="600" r="4"/><circle cx="1360" cy="680" r="4"/>
+  </g>
+  <g fill="#BD72FF" filter="url(#smallGlow)">
+    <circle cx="1255" cy="120" r="5"/><circle cx="1380" cy="230" r="4"/>
+    <circle cx="1255" cy="350" r="4"/><circle cx="960" cy="650" r="4"/>
+    <circle cx="1450" cy="570" r="4"/>
+  </g>
+
+  <!-- BRAND -->
+  <text x="45" y="52" fill="#F5FBFF" font-family="Arial,sans-serif" font-size="25" font-weight="800" letter-spacing="1">VED.TIWARI</text>
+  <text x="1450" y="49" text-anchor="end" fill="#67F5FF" font-family="monospace" font-size="11" letter-spacing="2">DEVELOPER INTERFACE // 2026</text>
+
+  <!-- MAIN FRAME GLOW -->
+  <rect x="305" y="80" width="1040" height="690" rx="28" stroke="#00DFFF" stroke-opacity=".25" stroke-width="15" filter="url(#shadow)"/>
+  <rect x="305" y="80" width="1040" height="690" rx="28" fill="#061020" fill-opacity=".48" stroke="url(#cyan)" stroke-width="2.4" filter="url(#softGlow)"/>
+
+  <!-- HERO -->
+  <text x="825" y="125" text-anchor="middle" fill="#B9D9E9" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">VED PRAKASH TIWARI  /  FULL STACK DEVELOPER</text>
+  <text x="825" y="178" text-anchor="middle" fill="#67F5FF" font-family="Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="1.5" filter="url(#smallGlow)">MODERN DEVELOPER</text>
+  <text x="825" y="205" text-anchor="middle" fill="#D9E9F5" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">MERN STACK  ·  BACKEND ENGINEERING  ·  SAAS BUILDER</text>
+
+  <!-- NAV -->
+  <g font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">
+    <text x="680" y="244" fill="#B8D0E3">ABOUT</text>
+    <text x="770" y="244" fill="#67F5FF">PROJECTS</text>
+    <text x="880" y="244" fill="#B8D0E3">SKILLS</text>
+    <text x="970" y="244" fill="#B8D0E3">CONTACT</text>
+  </g>
+  <path d="M766 252H850" stroke="#00E5FF" stroke-width="2.5" filter="url(#smallGlow)"/>
+
+  <!-- CODE EDITOR PANEL -->
+  <rect x="55" y="300" width="420" height="355" rx="17" fill="#00DFFF" fill-opacity=".12" filter="url(#shadow)"/>
+  <rect x="55" y="300" width="420" height="355" rx="17" fill="url(#editor)" stroke="#5AEFFF" stroke-width="1.7"/>
+  <g clip-path="url(#editorClip)">
+    <rect x="55" y="300" width="420" height="38" fill="#10283C"/>
+    <circle cx="77" cy="319" r="4" fill="#FF6B75"/>
+    <circle cx="92" cy="319" r="4" fill="#FFC65C"/>
+    <circle cx="107" cy="319" r="4" fill="#50DDA2"/>
+    <text x="128" y="324" fill="#A9F4FF" font-family="monospace" font-size="11" font-weight="700">VED.TIWARI  |  CODE</text>
+    <text x="440" y="324" text-anchor="end" fill="#7596AA" font-family="monospace" font-size="10">● ● ●</text>
+
+    <rect x="55" y="338" width="115" height="317" fill="#0B192B"/>
+    <text x="70" y="363" fill="#6C8CA4" font-family="monospace" font-size="10">EXPLORER</text>
+    <text x="72" y="392" fill="#A9C5D8" font-family="monospace" font-size="11">⌄  PORTFOLIO</text>
+    <text x="85" y="417" fill="#67F5FF" font-family="monospace" font-size="11">▸  about.js</text>
+    <text x="85" y="444" fill="#A9C5D8" font-family="monospace" font-size="11">▸  projects.js</text>
+    <text x="85" y="471" fill="#A9C5D8" font-family="monospace" font-size="11">▸  skills.js</text>
+    <text x="85" y="498" fill="#A9C5D8" font-family="monospace" font-size="11">▸  contact.js</text>
+    <path d="M170 338V655" stroke="#29445B"/>
+
+    <rect x="170" y="338" width="305" height="31" fill="#14263A"/>
+    <text x="185" y="358" fill="#D4E9F5" font-family="monospace" font-size="11">developer.js</text>
+    <text x="190" y="395" fill="#6D91A9" font-family="monospace" font-size="11">01</text>
+    <text x="220" y="395" fill="#C792EA" font-family="monospace" font-size="11">const</text>
+    <text x="263" y="395" fill="#67F5FF" font-family="monospace" font-size="11">developer</text>
+    <text x="332" y="395" fill="#E7EDF5" font-family="monospace" font-size="11">= {</text>
+    <text x="190" y="422" fill="#6D91A9" font-family="monospace" font-size="11">02</text>
+    <text x="220" y="422" fill="#A9C5D8" font-family="monospace" font-size="11">name:</text>
+    <text x="270" y="422" fill="#A6E3A1" font-family="monospace" font-size="11">"Ved Tiwari",</text>
+    <text x="190" y="449" fill="#6D91A9" font-family="monospace" font-size="11">03</text>
+    <text x="220" y="449" fill="#A9C5D8" font-family="monospace" font-size="11">stack:</text>
+    <text x="270" y="449" fill="#A6E3A1" font-family="monospace" font-size="11">"MERN",</text>
+    <text x="190" y="476" fill="#6D91A9" font-family="monospace" font-size="11">04</text>
+    <text x="220" y="476" fill="#A9C5D8" font-family="monospace" font-size="11">focus:</text>
+    <text x="270" y="476" fill="#A6E3A1" font-family="monospace" font-size="11">"Backend",</text>
+    <text x="190" y="503" fill="#6D91A9" font-family="monospace" font-size="11">05</text>
+    <text x="220" y="503" fill="#A9C5D8" font-family="monospace" font-size="11">build:</text>
+    <text x="270" y="503" fill="#A6E3A1" font-family="monospace" font-size="11">"SaaS",</text>
+    <text x="190" y="530" fill="#6D91A9" font-family="monospace" font-size="11">06</text>
+    <text x="220" y="530" fill="#A9C5D8" font-family="monospace" font-size="11">status:</text>
+    <text x="270" y="530" fill="#A6E3A1" font-family="monospace" font-size="11">"Building"</text>
+    <text x="190" y="557" fill="#6D91A9" font-family="monospace" font-size="11">07</text>
+    <text x="220" y="557" fill="#E7EDF5" font-family="monospace" font-size="11">};</text>
+    <text x="190" y="612" fill="#67F5FF" font-family="monospace" font-size="11">console.log("Let's build.");</text>
+  </g>
+
+  <!-- PROJECT CARD 1 -->
+  <rect x="520" y="290" width="270" height="350" rx="20" fill="#00DFFF" fill-opacity=".18" filter="url(#shadow)"/>
+  <rect x="520" y="290" width="270" height="350" rx="20" fill="url(#cardCyan)" stroke="#67F5FF" stroke-width="1.8"/>
+  <g clip-path="url(#card1Clip)">
+    <rect x="520" y="290" width="270" height="42" fill="#15374A"/>
+    <text x="540" y="317" fill="#E8FCFF" font-family="Arial,sans-serif" font-size="15" font-weight="700">LEADIFY PRO</text>
+    <text x="770" y="317" text-anchor="end" fill="#67F5FF" font-family="monospace" font-size="10">01 / SAAS</text>
+    <rect x="535" y="347" width="240" height="130" rx="12" fill="#07182B" stroke="#2D8199"/>
+    <rect x="550" y="363" width="210" height="98" rx="8" fill="#0D2940"/>
+    <rect x="562" y="376" width="76" height="8" rx="4" fill="#67F5FF" fill-opacity=".8"/>
+    <rect x="562" y="393" width="125" height="5" rx="2.5" fill="#8AB5C8" fill-opacity=".55"/>
+    <rect x="562" y="406" width="100" height="5" rx="2.5" fill="#8AB5C8" fill-opacity=".35"/>
+    <rect x="562" y="424" width="65" height="23" rx="5" fill="#007E9E"/>
+    <rect x="636" y="424" width="105" height="23" rx="5" fill="#152F4C" stroke="#3A6C83"/>
+    <circle cx="713" cy="384" r="17" stroke="#67F5FF" stroke-width="2"/>
+    <path d="M706 384L711 389L721 377" stroke="#67F5FF" stroke-width="2" stroke-linecap="round"/>
+    <text x="540" y="507" fill="#67F5FF" font-family="monospace" font-size="10">● LIVE SYSTEM</text>
+    <text x="540" y="534" fill="#F2FBFF" font-family="Arial,sans-serif" font-size="17" font-weight="700">Email &amp; OTP Platform</text>
+    <text x="540" y="557" fill="#B5C9D9" font-family="Arial,sans-serif" font-size="11">Secure multi-tenant email and</text>
+    <text x="540" y="573" fill="#B5C9D9" font-family="Arial,sans-serif" font-size="11">verification infrastructure.</text>
+    <text x="540" y="605" fill="#67F5FF" font-family="monospace" font-size="10">NODE  /  REACT  /  MONGODB</text>
+  </g>
+
+  <!-- PROJECT CARD 2 -->
+  <rect x="815" y="290" width="270" height="350" rx="20" fill="#B66BFF" fill-opacity=".18" filter="url(#shadow)"/>
+  <rect x="815" y="290" width="270" height="350" rx="20" fill="url(#cardPurple)" stroke="#C18BFF" stroke-width="1.8"/>
+  <g clip-path="url(#card2Clip)">
+    <rect x="815" y="290" width="270" height="42" fill="#33234E"/>
+    <text x="835" y="317" fill="#F4E8FF" font-family="Arial,sans-serif" font-size="15" font-weight="700">FLIPCODE</text>
+    <text x="1065" y="317" text-anchor="end" fill="#D8A7FF" font-family="monospace" font-size="10">02 / MARKET</text>
+    <rect x="830" y="347" width="240" height="130" rx="12" fill="#17172F" stroke="#8C65B6"/>
+    <rect x="842" y="359" width="216" height="106" rx="7" fill="#211C3D"/>
+    <rect x="851" y="369" width="198" height="18" rx="4" fill="#39285B"/>
+    <circle cx="862" cy="378" r="3" fill="#D8A7FF"/>
+    <rect x="875" y="375" width="70" height="5" rx="2" fill="#D8A7FF"/>
+    <rect x="851" y="397" width="58" height="55" rx="5" fill="#48306B"/>
+    <rect x="916" y="397" width="58" height="55" rx="5" fill="#23435B"/>
+    <rect x="981" y="397" width="58" height="55" rx="5" fill="#38406B"/>
+    <path d="M862 433L880 410L898 433" stroke="#E5C5FF" stroke-width="2"/>
+    <circle cx="945" cy="419" r="10" stroke="#67F5FF" stroke-width="2"/>
+    <path d="M1000 423L1010 410L1024 432" stroke="#D8A7FF" stroke-width="2"/>
+    <text x="835" y="507" fill="#D8A7FF" font-family="monospace" font-size="10">● MARKETPLACE SYSTEM</text>
+    <text x="835" y="534" fill="#F9F2FF" font-family="Arial,sans-serif" font-size="17" font-weight="700">Multi-Vendor Platform</text>
+    <text x="835" y="557" fill="#D0C0E0" font-family="Arial,sans-serif" font-size="11">Buyer, seller and admin ecosystem</text>
+    <text x="835" y="573" fill="#D0C0E0" font-family="Arial,sans-serif" font-size="11">with payments and AI features.</text>
+    <text x="835" y="605" fill="#D8A7FF" font-family="monospace" font-size="10">MERN  /  REDIS  /  RAZORPAY</text>
+  </g>
+
+  <!-- PROJECT CARD 3 -->
+  <rect x="1110" y="290" width="175" height="330" rx="20" fill="#00DFFF" fill-opacity=".15" filter="url(#shadow)"/>
+  <rect x="1110" y="290" width="175" height="330" rx="20" fill="url(#cardCyan)" stroke="#67F5FF" stroke-width="1.5"/>
+  <g clip-path="url(#card3Clip)">
+    <rect x="1110" y="290" width="175" height="42" fill="#15374A"/>
+    <text x="1126" y="317" fill="#E8FCFF" font-family="Arial,sans-serif" font-size="14" font-weight="700">SARGAM</text>
+    <rect x="1125" y="348" width="145" height="115" rx="10" fill="#0B1D34" stroke="#34768D"/>
+    <rect x="1140" y="360" width="50" height="90" rx="8" fill="#152D48" stroke="#67F5FF"/>
+    <rect x="1146" y="370" width="38" height="62" rx="4" fill="#0A182A"/>
+    <circle cx="1165" cy="401" r="13" stroke="#67F5FF" stroke-width="2"/>
+    <path d="M1165 388V414M1152 401H1178" stroke="#67F5FF" stroke-opacity=".6"/>
+    <rect x="1198" y="365" width="60" height="8" rx="4" fill="#67F5FF"/>
+    <rect x="1198" y="382" width="52" height="5" rx="2" fill="#739CB0"/>
+    <rect x="1198" y="395" width="60" height="5" rx="2" fill="#739CB0" fill-opacity=".6"/>
+    <rect x="1198" y="414" width="50" height="24" rx="5" fill="#0C7B95"/>
+    <text x="1126" y="492" fill="#67F5FF" font-family="monospace" font-size="9">03 / MOBILE</text>
+    <text x="1126" y="518" fill="#F2FBFF" font-family="Arial,sans-serif" font-size="16" font-weight="700">Mobile + Web</text>
+    <text x="1126" y="541" fill="#B5C9D9" font-family="Arial,sans-serif" font-size="10">React Native and</text>
+    <text x="1126" y="555" fill="#B5C9D9" font-family="Arial,sans-serif" font-size="10">MERN ecosystem.</text>
+    <text x="1126" y="590" fill="#67F5FF" font-family="monospace" font-size="9">REACT NATIVE</text>
+  </g>
+
+  <!-- PROJECT CARD 4 -->
+  <rect x="1300" y="310" width="150" height="300" rx="20" fill="#B66BFF" fill-opacity=".15" filter="url(#shadow)"/>
+  <rect x="1300" y="310" width="150" height="300" rx="20" fill="url(#cardPurple)" stroke="#C18BFF" stroke-width="1.5"/>
+  <g clip-path="url(#card4Clip)">
+    <rect x="1300" y="310" width="150" height="40" fill="#33234E"/>
+    <text x="1315" y="335" fill="#F4E8FF" font-family="Arial,sans-serif" font-size="13" font-weight="700">CAMPUS</text>
+    <rect x="1313" y="365" width="124" height="105" rx="9" fill="#17172F" stroke="#8C65B6"/>
+    <rect x="1324" y="377" width="102" height="14" rx="4" fill="#39285B"/>
+    <circle cx="1344" cy="424" r="21" fill="#7B4EAA" fill-opacity=".6"/>
+    <circle cx="1400" cy="424" r="21" fill="#276B85" fill-opacity=".6"/>
+    <path d="M1334 426L1344 414L1354 426M1390 426L1400 414L1410 426" stroke="#E8D2FF" stroke-width="2"/>
+    <text x="1315" y="497" fill="#D8A7FF" font-family="monospace" font-size="9">04 / FOOD TECH</text>
+    <text x="1315" y="523" fill="#F9F2FF" font-family="Arial,sans-serif" font-size="15" font-weight="700">Craving</text>
+    <text x="1315" y="548" fill="#D0C0E0" font-family="Arial,sans-serif" font-size="10">Food ordering</text>
+    <text x="1315" y="562" fill="#D0C0E0" font-family="Arial,sans-serif" font-size="10">and admin tools.</text>
+    <text x="1315" y="588" fill="#D8A7FF" font-family="monospace" font-size="9">MERN STACK</text>
+  </g>
+
+  <!-- BOTTOM RESPONSIVE PANEL -->
+  <text x="560" y="690" fill="#E5F7FF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">RESPONSIVE DEVELOPMENT</text>
+  <rect x="555" y="708" width="340" height="43" rx="10" fill="#0C1D32" stroke="#3D849B"/>
+  <rect x="570" y="718" width="24" height="25" rx="4" fill="#193D56" stroke="#67F5FF"/>
+  <rect x="575" y="722" width="14" height="15" rx="2" fill="#071323"/>
+  <rect x="610" y="715" width="42" height="29" rx="5" fill="#193D56" stroke="#67F5FF"/>
+  <rect x="615" y="720" width="32" height="18" rx="2" fill="#071323"/>
+  <rect x="670" y="716" width="65" height="27" rx="5" fill="#193D56" stroke="#67F5FF"/>
+  <rect x="677" y="721" width="51" height="17" rx="2" fill="#071323"/>
+  <text x="752" y="735" fill="#A9C9D9" font-family="monospace" font-size="10">MOBILE  /  TABLET  /  DESKTOP</text>
+
+  <!-- ACHIEVEMENTS PANEL -->
+  <text x="925" y="690" fill="#E5F7FF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1">DEVELOPER MILESTONES</text>
+  <rect x="920" y="708" width="510" height="43" rx="10" fill="#0C1D32" stroke="#7653A2"/>
+  <circle cx="944" cy="729" r="7" fill="#50DDA2"/>
+  <path d="M940 729L943 732L949 725" stroke="#06261B" stroke-width="1.7"/>
+  <text x="960" y="733" fill="#A8E8D0" font-family="Arial,sans-serif" font-size="11">25+ REPOSITORIES</text>
+  <circle cx="1100" cy="729" r="7" fill="#67F5FF"/>
+  <text x="1116" y="733" fill="#BCEFFF" font-family="Arial,sans-serif" font-size="11">20+ PROJECTS</text>
+  <circle cx="1250" cy="729" r="7" fill="#C18BFF"/>
+  <text x="1266" y="733" fill="#E1C5FF" font-family="Arial,sans-serif" font-size="11">150+ LEETCODE</text>
+
+  <!-- FOOTER -->
+  <text x="825" y="795" text-anchor="middle" fill="#67F5FF" font-family="monospace" font-size="13" letter-spacing="4">CODE  /  BUILD  /  INNOVATE</text>
+  <text x="825" y="818" text-anchor="middle" fill="#829FB4" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">VED PRAKASH TIWARI  ·  FULL STACK DEVELOPER</text>
+</svg>
