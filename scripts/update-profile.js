@@ -313,11 +313,17 @@ ${allRepositories}
 
   const after = readme.slice(endIndex);
 
+  const cleanedContent = generatedContent
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line.length > 0)
+    .join("\n");
+
   readme =
     before +
-    "\n" +
-    generatedContent +
-    "\n" +
+    "\n\n" +
+    cleanedContent +
+    "\n\n" +
     after;
 
   fs.writeFileSync(README_PATH, readme, "utf8");
