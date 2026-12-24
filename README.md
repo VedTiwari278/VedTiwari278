@@ -75,7 +75,7 @@ const vedTiwari = {
 | :--- | :--- | :--- |
 | **📱 QR-Based Canteen** | Smart QR-driven college canteen ordering & delivery system | [Repo](https://github.com/VedTiwari278/Qr_Based_Canteen) • [Live ↗](https://qr-based-canteen.vercel.app) |
 | **🔗 URL Shortener** | Fast link shortening web app deployed on Vercel | [Repo](https://github.com/VedTiwari278/URL_Short) • [Live ↗](https://url-short-liart.vercel.app) |
-| **🌐 Developer Portfolio** | Personal web portfolio built with Express & EJS | [Repo](https://github.com/VedTiwari278/MYPORTFOLIO) • [Live ↗](https://myportfolio-ap7t.onrender.com) |
+| **🌐 Developer Portfolio** | Personal web portfolio built with ReactJs | [Repo](https://github.com/VedTiwari278/MYPORTFOLIO) • [Live ↗](https://vedtiwari.vercel.app) |
 | **🤖 ML Programs** | Practical Python machine learning notebooks & code | [Explore ↗](https://github.com/VedTiwari278/Machine_Learning_Programs) |
 
 <div align="center">
