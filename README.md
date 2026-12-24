@@ -21,27 +21,51 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D0B1E,50:A855F7,100:0D0B1E" width="100%" />
 
 ## `01 / ABOUT ME`
 
-```javascript
+<table>
+<tr>
+<td width="58%" valign="top">
+
+```ts
 const developer = {
   name: "Ved Prakash Tiwari",
   role: "Full Stack Developer",
-  specialization: "MERN Stack",
+  specialization: "MERN Stack & SaaS Engineering",
+  basedIn: "India",
   focus: [
-    "Backend Engineering",
-    "REST API Development",
-    "SaaS Applications",
-    "Database Architecture"
+    "Scalable Backend Architecture",
+    "REST & Real-Time APIs",
+    "Multi-Tenant SaaS Products",
+    "Modern React / Next.js UI"
   ],
-  currentlyBuilding: ["WatsaLead", "Leadify Pro"],
+  currentlyBuilding: ["WatsaLead", "Leadify Pro", "CRMJIO"],
   portfolio: "https://vedtiwari.vercel.app"
 };
 ```
 
-I build modern web applications, scalable backend services and SaaS products using the MERN stack. I enjoy solving real-world problems through clean code and practical engineering.
+</td>
+<td width="42%" valign="top">
+
+### ⚡ What I Build
+
+- 🚀 **Full Stack SaaS** with multi-tenant isolation & billing
+- ⚙️ **High-Performance APIs** using Node.js, Express & Redis
+- 🗄️ **Database Architecture** in MongoDB, PostgreSQL & MySQL
+- 🎨 **Modern Interfaces** with React, Next.js & Tailwind CSS
+- 🤖 **Automation & Integrations** (Meta, WhatsApp, Razorpay, AI)
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_OPPORTUNITIES-7C3AED?style=for-the-badge" />
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D0B1E,50:7C3AED,100:0D0B1E" width="100%" />
 
 ## `02 / LIVE GITHUB OVERVIEW`
 
@@ -596,113 +620,182 @@ Thu, 24 Dec 2026 06:06:48 GMT
 
 <!-- GITHUB-LIVE-END -->
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D0B1E,50:A855F7,100:0D0B1E" width="100%" />
+
 ## `03 / FEATURED PROJECTS`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Leadify Pro
+### ⚡ Leadify Pro
 
-Multi-tenant Email & OTP SaaS.
+> Multi-tenant Email & OTP SaaS platform.
 
-- Encrypted SMTP credentials
-- OTP verification
-- API integration
-- Workspace isolation
+- 🔐 Encrypted SMTP credentials & workspace isolation
+- 📩 OTP verification & transactional delivery
+- 🔌 Developer-ready REST API integration
 
-**Tech:** Node.js · React · MongoDB
+<p>
+<img src="https://img.shields.io/badge/Node.js-7C3AED?style=flat-square&logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/React-5B21B6?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=white" />
+</p>
 
-[Repository](https://github.com/VedTiwari278/EMAIL-AND-OTP-SERVICES) · [Live](https://mail.watsalead.in)
+<a href="https://github.com/VedTiwari278/EMAIL-AND-OTP-SERVICES">
+<img src="https://img.shields.io/badge/REPOSITORY-1E1B4B?style=for-the-badge&logo=github&logoColor=C084FC" />
+</a>
+<a href="https://mail.watsalead.in">
+<img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### FlipCode Marketplace
+### 🛒 FlipCode Marketplace
 
-Multi-vendor marketplace ecosystem.
+> Multi-vendor e-commerce & AI-powered ecosystem.
 
-- Buyer storefront
-- Seller dashboard
-- Admin management
-- Razorpay integration
-- Gemini AI integration
+- 🛍️ Buyer storefront, seller & admin dashboards
+- 💳 Razorpay payment gateway integration
+- 🤖 Gemini AI-powered workflows & Redis caching
 
-**Tech:** MERN · Redis · Razorpay
+<p>
+<img src="https://img.shields.io/badge/MERN-7C3AED?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-5B21B6?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Razorpay-4C1D95?style=flat-square&logo=razorpay&logoColor=white" />
+</p>
 
-[Live Project](https://marketplace.watsalead.in)
+<a href="https://marketplace.watsalead.in">
+<img src="https://img.shields.io/badge/LIVE_PROJECT-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Sargam Ecosystem
+### 📱 Sargam Ecosystem
 
-Mobile and web application ecosystem.
+> Cross-platform mobile and web application suite.
 
-- React Native application
-- MERN backend
-- Web admin dashboard
+- 📲 React Native mobile application
+- ⚙️ Scalable MERN backend services
+- 🖥️ Real-time web admin dashboard
 
-**Tech:** React Native · MERN
+<p>
+<img src="https://img.shields.io/badge/React_Native-7C3AED?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/MERN_Stack-5B21B6?style=flat-square&logo=node.js&logoColor=white" />
+</p>
 
-[Repository](https://github.com/VedTiwari278/Sargam)
+<a href="https://github.com/VedTiwari278/Sargam">
+<img src="https://img.shields.io/badge/REPOSITORY-1E1B4B?style=for-the-badge&logo=github&logoColor=C084FC" />
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### Campus Craving
+### 🍔 Campus Craving
 
-Food ordering and restaurant platform.
+> Full-stack food ordering and restaurant platform.
 
-- Food ordering
-- Cart and checkout
-- Order management
-- Admin workflows
+- 🍕 Food browsing, cart & checkout flow
+- 📦 Live order tracking & management
+- 🛠️ Complete restaurant admin workflows
 
-**Tech:** MERN Stack
+<p>
+<img src="https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-5B21B6?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-4C1D95?style=flat-square&logo=mongodb&logoColor=white" />
+</p>
 
-[Repository](https://github.com/VedTiwari278/MAJOR_PROJECT) · [Live](https://major-project-one-alpha.vercel.app)
+<a href="https://github.com/VedTiwari278/MAJOR_PROJECT">
+<img src="https://img.shields.io/badge/REPOSITORY-1E1B4B?style=for-the-badge&logo=github&logoColor=C084FC" />
+</a>
+<a href="https://major-project-one-alpha.vercel.app">
+<img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 </td>
 </tr>
 </table>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D0B1E,50:7C3AED,100:0D0B1E" width="100%" />
+
 ## `04 / TECHNOLOGY STACK`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind,redux,nodejs,express,mongodb,redis,mysql,postgres,python,java,git,github,docker,aws,firebase,postman&theme=dark" />
+<table>
+<tr>
+<td align="center" width="33%">
+
+**Frontend & UI**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind,redux&theme=dark" />
+
+</td>
+<td align="center" width="33%">
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,mysql,postgres&theme=dark" />
+
+</td>
+<td align="center" width="33%">
+
+**Languages & DevOps**
+
+<img src="https://skillicons.dev/icons?i=python,java,git,github,docker,aws,firebase,postman&theme=dark" />
+
+</td>
+</tr>
+</table>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D0B1E,50:A855F7,100:0D0B1E" width="100%" />
 
 ## `05 / GITHUB ANALYTICS`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VedTiwari278&show_icons=true&hide_border=true&bg_color=050816&title_color=67F5FF&icon_color=BD80FF&text_color=E5F0FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VedTiwari278&show_icons=true&hide_border=true&bg_color=0D0B1E&title_color=C084FC&icon_color=A855F7&text_color=E2E8F0" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VedTiwari278&layout=compact&hide_border=true&bg_color=050816&title_color=67F5FF&text_color=E5F0FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VedTiwari278&layout=compact&hide_border=true&bg_color=0D0B1E&title_color=C084FC&text_color=E2E8F0" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=VedTiwari278&bg_color=050816&color=67F5FF&line=00D9F5&point=BD80FF&area=true&hide_border=true" />
+<br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=VedTiwari278&bg_color=0D0B1E&color=C084FC&line=A855F7&point=E879F9&area=true&hide_border=true" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D0B1E,50:7C3AED,100:0D0B1E" width="100%" />
 
 ## `06 / CONNECT`
 
 <div align="center">
 
-<a href="https://linkedin.com/in/vedtiwari278">LinkedIn</a> ·
-<a href="https://twitter.com/vedtiwari278">Twitter</a> ·
-<a href="https://instagram.com/vedprakash_431">Instagram</a> ·
-<a href="mailto:vedtiwari278@gmail.com">Email</a> ·
-<a href="https://vedtiwari.vercel.app">Portfolio</a>
+<a href="https://linkedin.com/in/vedtiwari278">
+<img src="https://img.shields.io/badge/LINKEDIN-1E1B4B?style=for-the-badge&logo=linkedin&logoColor=C084FC" />
+</a>
+<a href="https://twitter.com/vedtiwari278">
+<img src="https://img.shields.io/badge/TWITTER-1E1B4B?style=for-the-badge&logo=x&logoColor=C084FC" />
+</a>
+<a href="https://instagram.com/vedprakash_431">
+<img src="https://img.shields.io/badge/INSTAGRAM-1E1B4B?style=for-the-badge&logo=instagram&logoColor=C084FC" />
+</a>
+<a href="mailto:vedtiwari278@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://vedtiwari.vercel.app">
+<img src="https://img.shields.io/badge/PORTFOLIO-A855F7?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
 <br/><br/>
 
-**CODE. BUILD. INNOVATE.**
+**`{ CODE. BUILD. INNOVATE. }`**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0891B2,100:312E81&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B1E,50:5B21B6,100:7C3AED&height=110&section=footer" width="100%"/>
 
 </div>
